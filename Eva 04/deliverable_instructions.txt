@@ -1,0 +1,16 @@
+INSTRUCCIONES PARA ENTREGAR
+
+1) Subir todo el contenido de la carpeta 'mi-algoritmo-sha256' a un repositorio GitHub.
+2) Crear un tag con versión, por ejemplo: v1.0.0
+   git tag v1.0.0
+   git push origin v1.0.0
+
+3) El workflow en .github/workflows/build.yml se activará al pushear un tag v* y generará:
+   - dist/sha256.exe
+   - CHECKSUMS.txt
+   - Release con artefactos
+
+4) Si necesitas el MSI final, en Windows instala WiX Toolset y ejecuta:
+   powershell -ExecutionPolicy Bypass -File installer/build_installer.ps1
+
+5) Archiva todo en un ZIP y súbelo como entrega.

@@ -1,0 +1,3 @@
+# CHECKSUMS (ejemplo)
+# Nota: el pipeline genera el checksum real automáticamente.
+sha256.exe  A3F91B018C92D9B1378E90FCVD229832BBF66E0F11BEE120CCD9
